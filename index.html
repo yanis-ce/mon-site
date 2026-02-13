@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jeu de Couleurs</title>
+
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            transition: 0.5s;
+        }
+
+        button{
+            padding: 15px 30px;
+            font-size: 20px;
+            margin: 10px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🎨 Clique pour changer la couleur 🎨</h1>
+
+<p>Essaie tous les boutons !</p>
+
+<button onclick="rouge()">Rouge</button>
+<button onclick="bleu()">Bleu</button>
+<button onclick="vert()">Vert</button>
+<button onclick="random()">Random 🤯</button>
+
+<script>
+
+function rouge(){
+    document.body.style.backgroundColor = "red";
+}
+
+function bleu(){
+    document.body.style.backgroundColor = "blue";
+}
+
+function vert(){
+    document.body.style.backgroundColor = "green";
+}
+
+function random(){
+    let couleurs = ["purple","orange","pink","yellow","cyan","lime"];
+    let hasard = Math.floor(Math.random() * couleurs.length);
+    document.body.style.backgroundColor = couleurs[hasard];
+}
+
+</script>
+
+</body>
+</html>
